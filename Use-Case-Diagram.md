@@ -1,6 +1,6 @@
 # Use Case Diagram
  
-![Evidence Engine use case diagram](use_case_diagram.png)
+![Evidence Engine use case diagram](images/use_case_diagram.png)
 
 Evidence Engine helps college students find scholarly evidence for the reasons in their papers. The diagram shows one primary actor (the student) and three supporting actors (external systems Evidence Engine relies on), along with six use cases. The main goal, **Find Supporting Sources**, is refined with two `«include»` relationships and one `«extend»` relationship.
  
