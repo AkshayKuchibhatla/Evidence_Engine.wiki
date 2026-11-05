@@ -5,3 +5,4 @@
 - `backend/.../SearchRequestDto.java`: The incoming request body, which checks that the thesis and reason are not blank and are within the length limits.
 - `backend/.../SearchRequestRepository.java`: The database layer that uses Spring's `JdbcClient` to insert each request as a row in the `search_requests` table ([#24](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/24)).
 - `backend/.../SearchRequestService.java`: The core logic that saves each request, runs the agent in the background, and updates the status as it finishes or fails ([#24](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/24)).
+- `backend/.../ai`: The AI layer of the backend.
