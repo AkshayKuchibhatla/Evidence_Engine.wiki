@@ -1,6 +1,7 @@
 - `webpage.html`: The input form where the student enters a thesis and reason, which it turns into a JSON request ([#15](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/15)).
 - `SearchService.java`: The database connector that sends a query to GMU's Primo library search API and prints the title, type, and creation date of each of the first 10 results ([#18](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/18)).
 - `backend/.../SearchController.java`: The REST endpoints, where `POST /api/search` accepts a request and returns an ID and `GET /api/search/{id}` returns its status and result ([#16](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/16)).
-- `backend/.../SearchRequestDto.java`: The incoming request body, which checks that the thesis and reason are not blank and are within the length limits.
 - `backend/.../SearchRequest.java`: The stored request record holding the thesis, reason, status (PENDING, RUNNING, COMPLETED, or FAILED), and the agent's result or error.
+- `backend/.../SearchRequestDto.java`: The incoming request body, which checks that the thesis and reason are not blank and are within the length limits.
+- `backend/.../SearchRequestRepository.java`: The database layer that uses Spring's `JdbcClient` to insert each request as a row in the `search_requests` table ([#24](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/24)).
 - `backend/.../SearchRequestService.java`: The core logic that saves each request, runs the agent in the background, and updates the status as it finishes or fails ([#24](https://github.com/AkshayKuchibhatla/Evidence_Engine/issues/24)).
