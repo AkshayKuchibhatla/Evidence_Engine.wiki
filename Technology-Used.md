@@ -1,0 +1,21 @@
+
+- **Language and Build:** Java 21, Maven.
+- **Framework:** Spring Boot 3.5.7.
+  - Spring Web for the REST controllers.
+  - Jakarta Bean Validation for `@Valid`, `@NotBlank` and `@Size`.
+  - Spring JDBC (`JdbcClient`) for data access.
+- **Database:** H2, stored as a file in `backend/data/`, with the table created at startup from `schema.sql`.
+- **AI:** The Groq chat API through Java's built-in `HttpClient`.
+  - `openai/gpt-oss-20b` plans the query.
+  - `openai/gpt-oss-120b` ranks sources.
+- **Testing:** JUnit 5 with Spring's `@JdbcTest`.
+- **Logging:** SLF4J and Logback.
+- **Patterns:**
+  - Layered architecture (controller → service → repository).
+  - DTO for input.
+  - Repository.
+  - Constructor-based dependency injection.
+  - Immutable records for data (`SearchRequest`, `Source`, `RankedSource`).
+  - An interface seam (`LibrarySearch`).
+  - A mock fallback that stands in when no API key is present.
+  - Asynchronous processing on virtual threads.
