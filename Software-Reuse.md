@@ -1,0 +1,11 @@
+- **Frameworks and libraries:** Spring Boot (Apache 2.0), H2 database (MPL 2.0 / EPL 1.0), Hibernate Validator, Jayway `json-path` 3.0.0, and JUnit 5. All were pulled in through Maven.
+- **External services:** the Groq API, and the GMU library's Primo discovery site. `QueryPlan.gmuSearchUrl()` follows Primo's public search URL format.
+- **Websites used:**
+    - https://www.danvega.dev/blog/spring-jdbc-client
+    - https://www.sivalabs.in/blog/spring-boot-jdbcclient-tutorial/
+    - https://dev.to/gianfcop98/spring-boot-and-validation-a-complete-guide-with-valid-and-validated-471p
+    - https://bell-sw.com/blog/a-guide-to-using-virtual-threads-with-spring-boot/
+    - https://console.groq.com/docs/api-reference#chat
+    - https://console.groq.com/docs/structured-outputs
+    - https://docs.spring.io/spring-boot/3.5/appendix/test-auto-configuration/slices.html
+- **Was reuse beneficial?** Yes. Spring and H2 removed the boilerplate for the web layer, validation, and persistence. Reusing a hosted model meant our team did not need to build its own language-understanding code. The costs were a dependency on Groq's rate limits and availability (handled by `AiException` and mock mode) and the effort of checking AI output before trusting it.
