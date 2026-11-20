@@ -1,4 +1,4 @@
-# AS OF SPRINT 4
+# AS OF DELIVERABLE 04
 
 ## Contributions
 | Piece | Implemented by |
