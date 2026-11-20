@@ -7,3 +7,7 @@
     * Added a loading spinner to the search button in `index.html`. It shows while the request runs, since the AI and library calls take several seconds
 * Linked Groq API call to the backend to generate queries from the thesis and reason
     * Called `QueryPlanner` from `SearchRequestService.create()` so the thesis and reason become a boolean search query
+
+11/19/26
+* Added database capability to `SearchRequestService`
+    * Changed the previous code of `SearchRequestService`, which simply stored past searches in a temporary store object on the stack, to instead store them in an H2 database.
