@@ -4,10 +4,12 @@
   - Spring Web for the REST controllers.
   - Jakarta Bean Validation for `@Valid`, `@NotBlank` and `@Size`.
   - Spring JDBC (`JdbcClient`) for data access.
+- **Frontend:** a static page (`index.html`) built with HTML, Tailwind CSS and plain JavaScript (`XMLHttpRequest`), served by Spring Boot.
 - **Database:** H2, stored as a file in `backend/data/`, with the table created at startup from `schema.sql`.
 - **AI:** The Groq chat API through Java's built-in `HttpClient`.
   - `openai/gpt-oss-20b` plans the query.
   - `openai/gpt-oss-120b` ranks sources.
+- **Library search:** GMU's Primo JSON API, called with `HttpURLConnection`. A small `Json` helper class reads the response.
 - **Testing:** JUnit 5 with Spring's `@JdbcTest`.
 - **Logging:** SLF4J and Logback.
 - **Patterns:**
