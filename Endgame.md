@@ -29,10 +29,10 @@ This screenshot displays the loading state. A search takes several seconds becau
 This image shows the ranked results of the sources the AI agent finds. Our storyboard shows a student picking the strongest sources and an unordered list of articles did not help with that. Each card has a rank number (#1, #2, #3), so the best match comes first and students know where to start. A score badge (8/10) shows how well the source supports the student's reason. Students can compare sources without reading every abstract. A label and one-sentence explanation ("Strong support: …") say why the source received its score, so the ranking is not a black box. The badge color also changes with the score. For example: dark green for strong support, light green for alright support, amber for somewhat supported, and gray for barely connected. The number and the word repeat what the color shows so the meaning does not depend on color alone.
 
 ### No Supported Sources
-<img width="600" height="190" alt="Screenshot 2026-12-03 045248" src="https://github.com/user-attachments/assets/86ddfb53-ad4d-4366-a539-ca1fb3812364" />
-<img width="600" height="190" alt="Screenshot 2026-12-03 045258" src="https://github.com/user-attachments/assets/adc23be3-3289-4863-b526-44065894d7fc" />
+<img width="590" height="180" alt="Screenshot 2026-12-03 045248" src="https://github.com/user-attachments/assets/86ddfb53-ad4d-4366-a539-ca1fb3812364" />
+<img width="590" height="180" alt="Screenshot 2026-12-03 045258" src="https://github.com/user-attachments/assets/adc23be3-3289-4863-b526-44065894d7fc" />
 
-The AI agent returns the result on the left if no possible sources were found and returns the result on the left if the ranked score of every source is 3 or below.
+The AI agent returns the result on the left if no possible sources were found and returns the result on the right if the ranked score of every source is 3 or below. In an earlier version, both situations produced the same generic "no results" message. During user testing, we found that people couldn't tell whether the tool had failed, whether their input was too vague, or whether sources simply didn't exist. That ambiguity led them to give up or retry the same wording repeatedly. We separated the states because they mean different things. "No sources found" means the search returned nothing, while "None of these sources clearly support your reason" means results exist but are weak matches. Each message now tells the user what happened and what to do next. By being transparent about the AI's confidence, the interface avoids presenting unreliable sources as valid which reduces the risk of users citing weak evidence.
 
 
 ## Problems during Design
